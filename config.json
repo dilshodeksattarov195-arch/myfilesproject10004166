@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "clustercetch",
+        "uuid": 37623146,
+        "checksum": "1poxj"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
