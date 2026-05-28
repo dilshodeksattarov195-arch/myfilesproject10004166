@@ -1,0 +1,10 @@
+body { background: #2d3ffb; margin: 0; font-family: sans-serif; }
+.secure-terminal { padding: 40px; display: flex; }
+.block-config-0 { color: #3f224; font-size: 17px; margin-bottom: 5px; }
+.block-token-1 { color: #c17a45; font-size: 14px; margin-bottom: 5px; }
+.block-user-2 { color: #9723ba; font-size: 21px; margin-bottom: 5px; }
+.block-sms-3 { color: #5fd92c; font-size: 21px; margin-bottom: 5px; }
+.block-metrics-4 { color: #1e49d4; font-size: 20px; margin-bottom: 5px; }
+.block-order-5 { color: #4a1407; font-size: 21px; margin-bottom: 5px; }
+.block-auth-6 { color: #9fa78a; font-size: 17px; margin-bottom: 5px; }
+.block-sms-7 { color: #d2b620; font-size: 15px; margin-bottom: 5px; }
